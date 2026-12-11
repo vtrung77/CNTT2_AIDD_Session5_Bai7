@@ -1,0 +1,15 @@
+Command: npm run build
+Result: PASS (exit code 0), final source after accessibility/network fixes.
+Node.js: v24.18.0
+Vite: 7.1.5
+32 modules transformed.
+dist/index.html                    0.41 kB (gzip 0.29 kB)
+dist/assets/index-wVWPQaQC.css      3.27 kB (gzip 1.00 kB)
+dist/assets/index-DN1StCa1.js     196.97 kB (gzip 61.81 kB)
+Built in 715ms.
+
+Command: npm run test:e2e
+Result: PASS (exit code 0), 3 passed (4.8s).
+Browser: installed Google Chrome, Playwright channel chrome.
+Full report: test-results.json
+Screenshots: 01-room-schedule.png through 10-after-cancel.png.
